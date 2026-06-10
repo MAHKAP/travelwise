@@ -249,7 +249,7 @@ const Contact = () => {
 
                   {/* Email */}
                   <Box sx={{ display: 'flex', alignItems: 'center' }}>
-                    <a href="mailto:info@rccconsultant.co.in">
+                    <a href="mailto:mahendrakap@gmail.com">
                       <EmailIcon color="primary" sx={{ mr: 2, cursor: 'pointer' }} />
                     </a>
                     <Box>
@@ -258,10 +258,10 @@ const Contact = () => {
                       </Typography>
                       <Typography variant="body2" color="text.secondary">
                         <a
-                          href="mailto:info@rccconsultant.co.in"
+                          href="mailto:mahendrakap@gmail.com"
                           style={{ color: 'inherit', textDecoration: 'none' }}
                         >
-                          info@rccconsultant.co.in
+                          mahendrakap@gmail.com
                         </a>
                       </Typography>
                     </Box>

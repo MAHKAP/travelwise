@@ -251,4 +251,53 @@ export const packages: TourPackage[] = [
       },
     ],
   },
+  {
+    id: "AmazingThailand",
+    title: "Amazing Thailand",
+    location: "Thailand",
+    duration: "8 Days / 7 Nights",
+    price: "₹36,000",
+    image:
+      "/travelwise/packages/thailand.jpg",
+    description:
+      "Experience luxury water villas and crystal-clear lagoons.",
+    highlights: [
+      "Overwater Villa Stay",
+      "All Inclusive Meals",
+      "Snorkeling & Diving",
+      "Sunset Cruise",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrival & Resort Check-in",
+        description:
+          "Arrival by speedboat transfer. Welcome drink and leisure time.",
+      },
+      {
+        day: 2,
+        title: "Water Sports Adventure",
+        description:
+          "Snorkeling, scuba diving and optional water sports activities.",
+      },
+      {
+        day: 3,
+        title: "Island Exploration",
+        description:
+          "Guided island tour and sunset cruise experience.",
+      },
+      {
+        day: 4,
+        title: "Relaxation Day",
+        description:
+          "Enjoy spa session and private beach time.",
+      },
+      {
+        day: 5,
+        title: "Departure",
+        description:
+          "Transfer to airport via speedboat.",
+      },
+    ],
+  },
 ];

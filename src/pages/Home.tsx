@@ -10,11 +10,11 @@ import { Autoplay } from "swiper/modules";
 const destinations = [
     {
       name: "Maldives",
-      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      image: "/travelwise/packages/maldives.jpg",
     },
     {
-      name: "Switzerland",
-      image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      name: "Sri Lanka",
+      image: "/travelwise/packages/srilanka.jpg",
     },
     {
       name: "Dubai",
@@ -22,11 +22,11 @@ const destinations = [
     },
     {
       name: "Bhutan",
-      image: "https://images.unsplash.com/photo-1548013146-72479768bada",
+      image: "/travelwise/packages/bhutan.jpg",
     },
     {
       name: "Thailand",
-      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      image: "/travelwise/packages/thailand.jpg",
     },
   ];
 

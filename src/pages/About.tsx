@@ -10,14 +10,9 @@ interface TeamMember {
 
 const teamMembers: TeamMember[] = [
   {
-    name: "Aarav Sharma",
+    name: "Mahendra Kapgate",
     role: "Founder & CEO",
     image: "/travelwise/team/team1.jpg",
-  },
-  {
-    name: "Pravin Deshmukh",
-    role: "Head of Operations",
-    image: "/travelwise/team/team3.jpg",
   },
   {
     name: "Rohan Mehta",

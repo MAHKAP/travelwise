@@ -17,7 +17,7 @@ const blogPosts: BlogPost[] = [
     title: "Best season to visit Goa: A month-by-month guide",
     date: "Feb 5, 2025",
     author: "Admin",
-    image: "/travelwise/blog/rcc1.jpg",
+    image: "/travelwise/blog/dudhsagar.jpg",
     excerpt:
       "At Spice by the Bay, every dish has a story—but one dish stands out as our true signature: [Your Signature Dish Name, e.g., Goan Fish Curry]. Guests love it for its authentic flavor, and today, we’re taking you behind the scenes to show how it’s crafted with passion and care.",
     content:
@@ -25,10 +25,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: 2,
-    title: "Top 10 Must-Try Dishes at Goa’s Best Seafood Restaurant",
+    title: "Best Season to Visit Bhutan",
     date: "Jan 20, 2025",
     author: "Admin",
-    image: "/travelwise/blog/seafood1.jpg",
+    image: "/travelwise/blog/bhutan.jpg",
     excerpt:
       "At Spice by the Bay, every dish tells a story of flavor, tradition, and passion. Whether you’re a first-time guest or a loyal customer, these signature dishes are the heart of our menu and the ones we recommend you don’t miss!",
     content: "Full blog content here..."

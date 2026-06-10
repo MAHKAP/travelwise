@@ -6,7 +6,7 @@ const LeadPopup: React.FC = () => {
   useEffect(() => {
     const timer = setTimeout(() => {
       setIsOpen(true);
-    }, 10000);
+    }, 20000);
 
     return () => clearTimeout(timer);
   }, []);
@@ -14,10 +14,11 @@ const LeadPopup: React.FC = () => {
   // Optional: Reopen after 60 sec if closed
   const handleClose = () => {
     setIsOpen(false);
-
+/*
     setTimeout(() => {
       setIsOpen(true);
     }, 60000); // reopen after 1 min
+    */
   };
 
   if (!isOpen) return null;
@@ -91,7 +92,8 @@ const LeadPopup: React.FC = () => {
               <option>Goa</option>
               <option>Maldives</option>
               <option>Dubai</option>
-              <option>Switzerland</option>
+              <option>Bhutan</option>
+              <option>Thailand</option>
             </select>
             
           </div>
